@@ -1,9 +1,9 @@
 import { configureStore } from "@reduxjs/toolkit";
-import quotesReducer from "../features/quotes/quotesSlice";
+import usersReducer from "../features/users/usersSlice";
 
 const store = configureStore({
   reducer: {
-    quotes: quotesReducer,
+    users: usersReducer,
   },
 });
 
